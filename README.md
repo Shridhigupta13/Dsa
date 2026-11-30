@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Shridhigupta13/Dsa/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Shridhigupta13/Dsa/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Shridhigupta13/Dsa/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/Shridhigupta13/Dsa/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shridhigupta13/Dsa/tree/master/0268-missing-number) |
 | [0368-largest-divisible-subset](https://github.com/Shridhigupta13/Dsa/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shridhigupta13/Dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Shridhigupta13/Dsa/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shridhigupta13/Dsa/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Longest Increasing Subsequence
 |  |
@@ -331,4 +333,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Shridhigupta13/Dsa/tree/master/0069-sqrtx) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Shridhigupta13/Dsa/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
