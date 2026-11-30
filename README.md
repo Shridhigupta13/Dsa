@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Shridhigupta13/Dsa/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Shridhigupta13/Dsa/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Shridhigupta13/Dsa/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Shridhigupta13/Dsa/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Shridhigupta13/Dsa/tree/master/0389-find-the-difference) |
 | [0980-unique-paths-iii](https://github.com/Shridhigupta13/Dsa/tree/master/0980-unique-paths-iii) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Shridhigupta13/Dsa/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Shridhigupta13/Dsa/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Shridhigupta13/Dsa/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/Shridhigupta13/Dsa/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Shridhigupta13/Dsa/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shridhigupta13/Dsa/tree/master/0268-missing-number) |
 | [0368-largest-divisible-subset](https://github.com/Shridhigupta13/Dsa/tree/master/0368-largest-divisible-subset) |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shridhigupta13/Dsa/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/Shridhigupta13/Dsa/tree/master/0024-swap-nodes-in-pairs) |
+| [0231-power-of-two](https://github.com/Shridhigupta13/Dsa/tree/master/0231-power-of-two) |
 ## Combinatorics
 |  |
 | ------- |
