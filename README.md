@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Shridhigupta13/Dsa/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Shridhigupta13/Dsa/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Shridhigupta13/Dsa/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Shridhigupta13/Dsa/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Shridhigupta13/Dsa/tree/master/0389-find-the-difference) |
 | [0980-unique-paths-iii](https://github.com/Shridhigupta13/Dsa/tree/master/0980-unique-paths-iii) |
 ## Matrix
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Shridhigupta13/Dsa/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shridhigupta13/Dsa/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Shridhigupta13/Dsa/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Shridhigupta13/Dsa/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/Shridhigupta13/Dsa/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shridhigupta13/Dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0728-self-dividing-numbers](https://github.com/Shridhigupta13/Dsa/tree/master/0728-self-dividing-numbers) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Shridhigupta13/Dsa/tree/master/0024-swap-nodes-in-pairs) |
 | [0231-power-of-two](https://github.com/Shridhigupta13/Dsa/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Shridhigupta13/Dsa/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Shridhigupta13/Dsa/tree/master/0342-power-of-four) |
 ## Combinatorics
 |  |
 | ------- |
