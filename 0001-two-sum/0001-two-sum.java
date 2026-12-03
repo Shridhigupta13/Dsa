@@ -1,15 +1,20 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
        int n = nums.length;
-       int [] ans = new int[2];
+       int firstidx = -1;
+       int secondix = -1;
        for(int i=0; i<n; i++){
-        for(int j=1; j<n; j++){
-            if(i != j && nums[i]+nums[j] == target){
-                ans[0] = i;
-                ans[1] = j;
+        for(int j=i+1; j<n; j++){
+            if(nums[i]+nums[j] == target){
+                firstidx = i;
+                secondix = j;
+                break;
             }
          }
-       } 
-       return ans;
+       }
+       int [] dp = new int[2];
+       dp[0] = firstidx;
+       dp[1] = secondix; 
+       return dp;
     }
 }
