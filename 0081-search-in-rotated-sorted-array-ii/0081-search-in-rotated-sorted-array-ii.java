@@ -23,7 +23,7 @@ class Solution {
                 if(nums[mid] < target && target <= nums[hi]){
                     lo =mid+1;
                 }else{
-                    hi =mid;
+                    hi =mid -1;
                 }
             }
         }
