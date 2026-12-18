@@ -1,12 +1,17 @@
 class Solution {
     public int[] countBits(int n) {
-
-        int[] dp = new int[n + 1];
-
-        for (int i = 1; i <= n; i++) {
-            dp[i] = dp[i >> 1] + (i & 1);
+        int[] output = new int[n+1];
+        for(int i=0; i <= n; i++){
+            int count =0;
+            int curr = i;
+            while(curr>0){
+                if((curr & 1)==1){
+                    count += 1;
+                } 
+                curr = curr >>> 1;
+            }
+            output[i] = count;
         }
-
-        return dp;
+        return output;
     }
 }
