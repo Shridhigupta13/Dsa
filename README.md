@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/Shridhigupta13/Dsa/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shridhigupta13/Dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0728-self-dividing-numbers](https://github.com/Shridhigupta13/Dsa/tree/master/0728-self-dividing-numbers) |
+| [1492-the-kth-factor-of-n](https://github.com/Shridhigupta13/Dsa/tree/master/1492-the-kth-factor-of-n) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Shridhigupta13/Dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Shridhigupta13/Dsa/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2235-add-two-integers](https://github.com/Shridhigupta13/Dsa/tree/master/2235-add-two-integers) |
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Shridhigupta13/Dsa/tree/master/0258-add-digits) |
+| [1492-the-kth-factor-of-n](https://github.com/Shridhigupta13/Dsa/tree/master/1492-the-kth-factor-of-n) |
 ## Tree
 |  |
 | ------- |
@@ -388,4 +390,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shridhigupta13/Dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Shridhigupta13/Dsa/tree/master/0226-invert-binary-tree) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Shridhigupta13/Dsa/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
