@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Shridhigupta13/Dsa/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2235-add-two-integers](https://github.com/Shridhigupta13/Dsa/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/Shridhigupta13/Dsa/tree/master/2409-count-days-spent-together) |
+| [2652-sum-multiples](https://github.com/Shridhigupta13/Dsa/tree/master/2652-sum-multiples) |
 | [3536-maximum-product-of-two-digits](https://github.com/Shridhigupta13/Dsa/tree/master/3536-maximum-product-of-two-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Shridhigupta13/Dsa/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Recursion
